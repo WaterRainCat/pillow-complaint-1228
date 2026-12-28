@@ -9,9 +9,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I memorized the drool dent of your head, got hugged like a "
-    "hostage and fluff-punched at 3 a.m., and you flip me for my "
-    "cold side like warmth was a betrayal."
+    "I know your drool dent by heart, yet I'm hugged like a "
+    "hostage, fluff-punched at 3 a.m., then flipped for my cold "
+    "side like warmth was a betrayal."
 )
 
 
